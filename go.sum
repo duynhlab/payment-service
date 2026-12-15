@@ -54,10 +54,10 @@ github.com/duynhlab/pkg/authmw v0.38.0 h1:J9nSlrD0aGrb50UNp4G0uJcUsORiAsYT7fuWA4
 github.com/duynhlab/pkg/authmw v0.38.0/go.mod h1:zJheLTQRZZaJknGZcO5jsbijPjA5VeypQmphSsPcZnM=
 github.com/duynhlab/pkg/dbx v0.40.1 h1:xKEukAmrTJRaUCXr2YPDCu6foyDA/CjnInWg65YpUh8=
 github.com/duynhlab/pkg/dbx v0.40.1/go.mod h1:vixxB5HoXUxO3hi15uL/BtMzF3Cfi8/bAiPuX40YrZk=
-github.com/duynhlab/pkg/grpcx v0.38.0 h1:M5c/LiPmMAvo4HGxDZ9ZoaNCSjiRa0xpjGdXm0Loni0=
-github.com/duynhlab/pkg/grpcx v0.38.0/go.mod h1:QWIROQ6eg+xw8+8ouREjpeVBGbC3pwaxiPAnHafrz9k=
-github.com/duynhlab/pkg/httpmw v0.4.0 h1:eQRGOJqFf2EtaOkV5EC59JM3+rUt8xRTCWAxxONAsDU=
-github.com/duynhlab/pkg/httpmw v0.4.0/go.mod h1:a68cAq+KGakPQUYOaHQfE2EYOFOGwVoYG/bAan+YQ5I=
+github.com/duynhlab/pkg/grpcx v0.39.0 h1:kpKX8/tifKGpri9wPeafv4H3Dq9bwfugh/9EUkmvFz0=
+github.com/duynhlab/pkg/grpcx v0.39.0/go.mod h1:QWIROQ6eg+xw8+8ouREjpeVBGbC3pwaxiPAnHafrz9k=
+github.com/duynhlab/pkg/httpmw v0.5.0 h1:QTLAuS9Mc66Ohw4qFLGO3oj31Zcx6PnwaNh2iniWqF8=
+github.com/duynhlab/pkg/httpmw v0.5.0/go.mod h1:B4Eqc84nqYV+GUTec189dIwNw/4ZAAZmonKdE+uNbak=
 github.com/duynhlab/pkg/httpx v0.38.0 h1:0hc7NBm6Rxpq5lLywaANUwPDL9M9b3qpvGTzlsfOI7Y=
 github.com/duynhlab/pkg/httpx v0.38.0/go.mod h1:Rjhq+qEQDye4hyNVvWQcH2flvDLRpMQ7nuAa9lX/Kl0=
 github.com/duynhlab/pkg/idempotency v0.38.0 h1:gd40LQvPq5wHEZrFJTjeTKkCWWdLfmyP8OYHhipYvOM=
